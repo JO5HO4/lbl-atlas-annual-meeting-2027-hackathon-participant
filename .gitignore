@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.leaderboard_name
+.submissions.log
+submissions/submitted/
