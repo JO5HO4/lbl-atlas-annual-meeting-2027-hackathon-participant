@@ -4,8 +4,8 @@ description: Score a hackathon submission on the 20 dev pairs and compare it pai
 argument-hint: "[file] [file to compare with, default submissions/baseline.py]"
 ---
 
-1. Files: the first of `$ARGUMENTS`, else `submissions/mine.py`; the comparison file is the
-   second, else `submissions/baseline.py`.
+1. Use the first requested file as the candidate (default `submissions/mine.py`) and the
+   second as the comparison (default `submissions/baseline.py`).
 2. Run `python evaluate.py <file> --split dev` and the same for the comparison file.
 3. Show one table: pair, K, Z of each file, and the relative change `100 * (Z / Z_other - 1)`
    (write "n/a" when the other Z is 0). Then the mean Z of each, and the mean relative change

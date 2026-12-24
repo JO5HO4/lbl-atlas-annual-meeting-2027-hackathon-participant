@@ -46,7 +46,7 @@ python evaluate.py submissions/mine.py --split dev                      # 4. sco
 curl -T submissions/mine.py https://cernbox.cern.ch/remote.php/dav/public-files/maehWTRs7sGkhSs/<yourname>.py   # 5. submit
 ```
 
-**Submitting:** command 5 uploads your file (on Windows type `curl.exe`, not `curl`), or drag and drop it on the [CERNBox upload page](https://cernbox.cern.ch/s/maehWTRs7sGkhSs). **Pick a name for the leaderboard** (letters, digits and `-`, up to 40 characters, shown in lower case; e.g. `joshua-ho`) **and name your file after it**: `joshua-ho.py`, or `joshua-ho_v2.py` (everything from the first `_` on is ignored). Use the same name for every submission and in the end-of-session survey, and pick something distinctive: uploads with the same name count as one entry. A reply like `{"filename":"joshua-ho_x7k2p.py"}` means it arrived (CERNBox adds a random suffix; that's fine). The folder is upload-only, so nobody, you included, can see what is in it. In Claude Code, `/submit` does all of this for you: it checks the file, asks you, uploads it and keeps a log.
+**Submitting:** command 5 uploads your file (on Windows type `curl.exe`, not `curl`), or drag and drop it on the [CERNBox upload page](https://cernbox.cern.ch/s/maehWTRs7sGkhSs). **Pick a name for the leaderboard** (start with a letter or digit, use only letters, digits and `-`, up to 40 characters, `baseline` is reserved, shown in lower case; e.g. `joshua-ho`) **and name your file after it**: `joshua-ho.py`, or `joshua-ho_v2.py` (everything from the first `_` on is ignored). Use the same name for every submission and in the end-of-session survey, and pick something distinctive: uploads with the same name count as one entry. A reply like `{"filename":"joshua-ho_x7k2p.py"}` means it arrived (CERNBox adds a random suffix; that's fine). The folder is upload-only, so nobody, you included, can see what is in it. You can also use `$submit` in Codex or `/submit` in Claude Code. Both check the file, ask for confirmation, upload it and keep a local log.
 
 You can submit up to 5 times (later uploads are ignored). Your best submission on the 10 public test pairs is the one that counts; the live board shows the Z of each of those 10 pairs, and the other 30 stay hidden until the end. The live board shows your **% improvement over the median entry**; since it compares you with everyone else, it moves as people submit. The final ranking uses all test pairs.
 
@@ -64,7 +64,8 @@ Per analysis, on the data: `Z_total = sqrt(sum_i max(Z_i^2 - s_i/b_i, 0))` over 
 | `submissions/baseline.py` | the baseline to beat |
 | `submissions/examples/01_single_cut.py` | one simple example: the cut on the mean score that maximises Z on the MC |
 | `check_submission.py` | checks a file against the rules below and runs it on every dev pair: `python check_submission.py submissions/mine.py` |
-| `AGENTS.md`, `CLAUDE.md`, `.claude/skills/` | notes for coding agents, and Claude Code commands: `/check-submission`, `/score-dev`, `/plot-pair`, `/submit` (checks, asks you, uploads, and keeps a log of your submissions) |
+| `AGENTS.md`, `.agents/skills/` | Codex instructions and skills. Try `$plot-pair dev_03`, `$score-dev`, `$check-submission` or `$submit` in the cloned folder. |
+| `CLAUDE.md`, `.claude/skills/` | Claude Code instructions and equivalent commands `/plot-pair`, `/score-dev`, `/check-submission` and `/submit`. |
 
 Handy helpers:
 

@@ -4,7 +4,7 @@ description: Plot one hackathon MC/data pair (score histograms, 2D and 3D scatte
 argument-hint: "<pair, e.g. dev_03> [submission file]"
 ---
 
-1. The pair is the first of `$ARGUMENTS` (e.g. `dev_03`, `test_12`); ask if none is given. A
+1. Use the requested pair (e.g. `dev_03`, `test_12`); ask if none is given. A
    submission file, if given second, adds a panel with its categories (Z per category on dev
    pairs only, since test data have no labels).
 2. Run `python plot_scenario.py <pair>` (add `--submission <file>`). It writes

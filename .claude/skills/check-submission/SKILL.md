@@ -4,7 +4,7 @@ description: Check that a hackathon submission file follows the rules (one self-
 argument-hint: "[file, default submissions/mine.py]"
 ---
 
-1. Use `$ARGUMENTS` if given, else `submissions/mine.py`.
+1. Use the requested file, defaulting to `submissions/mine.py`.
 2. Run `python check_submission.py <file>` (add `--name <name>` if `.leaderboard_name` exists).
 3. If it prints OK, report the dev mean Z and the slowest pair's time.
 4. If it prints FAIL, explain each problem in plain words and how to fix it:
